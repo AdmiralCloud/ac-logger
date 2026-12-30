@@ -1,3 +1,12 @@
+## [4.0.11](https://github.com/admiralcloud/ac-logger/compare/v4.0.10..v4.0.11) (2026-12-30 19:47:19)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [c6310c16a009ea4899a8866f79236c441d9b0e10](https://github.com/admiralcloud/ac-logger/commit/c6310c16a009ea4899a8866f79236c441d9b0e10)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
 ## [4.0.10](https://github.com/admiralcloud/ac-logger/compare/v4.0.9..v4.0.10) (2026-11-29 14:16:56)
 
 
